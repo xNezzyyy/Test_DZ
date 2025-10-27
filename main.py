@@ -20,3 +20,7 @@ while cnt_moves>0:
     else: print("ИЗМЕНИТЕ ИСХОДНЫЕ ДАННЫЕ")
     for i in range(3):
         print(hist[i])
+        hist[int(a[:1])-1][int(a[1:2])-1] in ["!", "_", "*"]:
+        cnt_moves-=1
+        hist[int(a[:1])-1][int(a[1:2])-1]=a[-1]
+    else: print("ИЗМЕНИТЕ ИСХОДНЫЕ ДАННЫЕ")
